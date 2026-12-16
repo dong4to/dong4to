@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Felipe 👋</h1>
 
 <p align="center">
-  <b>Software Engineer</b> · Full-stack web &amp; AI/ML
+  <b>Software Engineer</b> · Full-stack &amp; AI/ML
 </p>
 
 <p align="center">
